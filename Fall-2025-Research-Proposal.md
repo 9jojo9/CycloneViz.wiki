@@ -1,47 +1,46 @@
 Jojo Zhou
 
-**Research Rotation Goals**
+## **Research Rotation Goals**
 
 During my Fall 2025 project under the mentorship of Dr. Robbie Parks, I aim to accomplish the following:
 
-1. Develop an interactive RShiny application for cyclone risk visualization: Create a web-based tool similar to G-TROPIC that integrates simulated global cyclone data, allowing users to explore cyclone frequency, intensity, and regional exposure interactively.
+1. Develop an interactive RShiny application for TC exposure risk visualization: Build a web-based tool that integrates analysis outputs on tropical cyclone (TC) exposure risk, enabling users to explore changes in risk between 1980 and 2020 across multiple scales.
 
-2. Advance technical skills in RShiny and spatial data visualization: Improve my ability to build interactive dashboards in R, manage large simulated datasets, and integrate geospatial visualization libraries (e.g., leaflet, sf, ggplot2).
+2. Advance technical skills in RShiny and geospatial data visualization: Strengthen my ability to work with spatial datasets in R (using packages such as sf, leaflet, and ggplot2) and create interactive dashboards that present multi-scale, multi-driver risk data.
 
-3. Strengthen understanding of climate risk modeling: Gain deeper insight into the process of simulating natural hazard data, analyzing cyclone patterns, and translating complex climate data into accessible formats for researchers, policymakers, and the public.
+3. Enhance understanding of climate and demographic drivers of risk: Learn how to interpret and communicate the relative contributions of climate change versus population change in shaping cyclone exposure risks at country, state/district, and city levels.
 
-**Research Objective and Data Analysis Plan**
+## **Research Objective and Data Analysis Plan**
 
-Objective: Develop an interactive visualization platform in RShiny to explore global cyclone hazard and risk using simulated climate data.
+### Objective
+Build an interactive RShiny app to visualize changes in tropical cyclone (TC) exposure risk from 1980–2020, separating overall, climate-driven, and population-driven components across countries, states/districts, and cities.
 
-Data Analysis Plan:
+### Plan
 
-1. Process simulated global cyclone datasets (when available).
+**Data preparation**
 
-2. Ensure consistent formatting of variables such as storm tracks, wind speed, intensity, and landfall location.
+* Use collaborator-provided dataset with exposure variables (overall, climate-driven, population-driven), administrative units, and spatial geometries.
 
-3. Exploratory analysis
+* Standardize formats and check spatial boundaries for accuracy.
 
-4. Summarize cyclone frequency, intensity distributions, and geographic variability.
+**Exploratory analysis**
 
-5. Identify key risk indicators (e.g., annual probability of landfall, maximum wind speed by region).
+* Summarize exposure risk trends by scale (country, state/district, city).
 
-Risk modeling framework
+* Compare the relative contributions of climate vs. population drivers.
 
-Define risk exposure metrics (e.g., population or infrastructure at risk by region, if data is available).
+**Visualization design**
 
-Calculate summary statistics at global, regional, and national levels.
+* Create interactive maps of TC exposure risk.
 
-Interactive visualization design
+* Add filters for geography, driver of change, and time frame.
 
-Build geospatial visualizations (storm tracks, intensity maps) using R packages (leaflet, mapview, plotly).
+* Include supporting charts (bar plots, time series).
 
-Enable user interactivity (filters by year, storm category, region).
+**App deployment**
 
-Provide downloadable plots and summary tables.
+* Build the Shiny app with reactive filters and mapping.
 
-Application deployment and testing
+* Test for usability and performance.
 
-Deploy prototype RShiny app to shinyapps.io.
-
-Gather feedback on usability and interpretability.
+* Deploy on shinyapps.io and refine based on feedback.
