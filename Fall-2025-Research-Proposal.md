@@ -1,4 +1,4 @@
-Jojo Zhou
+Jojo Zhou ｜ jz3869@columbia.edu
 
 ## **Research Rotation Goals**
 
